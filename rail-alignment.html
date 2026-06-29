@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crane Rail Installation & Alignment | Cranelix Engineers</title>
+    <meta name="description"
+        content="Professional crane rail installation and alignment services. Eliminate wheel wear and ensure smooth crane travel with laser alignment.">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Roboto:wght@400;500;700;900&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <!-- Tailwind CSS -->
+    <link href="assets/css/style.css" rel="stylesheet">
+</head>
+
+<body class="font-sans text-slate-800 antialiased bg-gray-50 flex flex-col min-h-screen">
+
+    <!-- Header (Modern Refresh) -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-sm border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="index.html" class="flex items-center gap-3 group">
+                        <!-- Placeholder Logo -->
+                        <div
+                            class="w-10 h-10 bg-primary rounded-lg flex items-center justify-center text-accent font-mono font-bold text-xl group-hover:rotate-12 transition-transform">
+                            CE
+                        </div>
+                        <div class="flex flex-col">
+                            <span
+                                class="font-heading font-black text-2xl tracking-tighter text-primary leading-none group-hover:text-slate-700 transition">CRANELIX</span>
+                            <span
+                                class="text-[0.6rem] font-mono font-bold tracking-[0.2em] text-secondary uppercase">Engineers</span>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Desktop Nav (Centered) -->
+                <nav class="hidden lg:flex absolute left-1/2 transform -translate-x-1/2 space-x-8 items-center">
+                    <a href="index.html"
+                        class="font-mono text-sm font-bold text-slate-500 hover:text-black uppercase tracking-widest transition">Home</a>
+                    <a href="about.html"
+                        class="font-mono text-sm font-bold text-slate-500 hover:text-black uppercase tracking-widest transition">About</a>
+                    <a href="services.html"
+                        class="font-mono text-sm font-bold text-slate-500 hover:text-black uppercase tracking-widest transition">Services</a>
+                    <a href="industries.html"
+                        class="font-mono text-sm font-bold text-slate-500 hover:text-black uppercase tracking-widest transition">Industries</a>
+                    <a href="contact.html"
+                        class="font-mono text-sm font-bold text-slate-500 hover:text-black uppercase tracking-widest transition">Contact</a>
+                </nav>
+
+                <!-- Right Actions -->
+                <div class="hidden lg:flex items-center gap-6">
+                    <a href="tel:+919876543210"
+                        class="hidden xl:flex items-center gap-2 text-slate-500 hover:text-black font-mono text-sm font-bold transition whitespace-nowrap">
+                        <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                        </svg>
+                        <span>+91 98765 43210</span>
+                    </a>
+                    <a href="contact.html"
+                        class="flex items-center justify-center gap-2 bg-accent hover:bg-accent-hover text-black px-6 py-2.5 rounded-md font-mono font-bold uppercase text-sm shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] hover:shadow-none hover:translate-x-[2px] hover:translate-y-[2px] border-2 border-transparent hover:border-black transition-all whitespace-nowrap">
+                        Get Quote
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="lg:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-black transition focus:outline-none p-2">
+                        <svg class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Panel -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-gray-100 absolute w-full shadow-2xl">
+            <div class="px-6 py-6 space-y-4">
+                <a href="index.html"
+                    class="block font-mono text-base font-bold text-slate-600 hover:text-black uppercase tracking-wider">Home</a>
+                <a href="about.html"
+                    class="block font-mono text-base font-bold text-slate-600 hover:text-black uppercase tracking-wider">About
+                    Us</a>
+                <a href="services.html"
+                    class="block font-mono text-base font-bold text-slate-600 hover:text-black uppercase tracking-wider">Services</a>
+                <a href="industries.html"
+                    class="block font-mono text-base font-bold text-slate-600 hover:text-black uppercase tracking-wider">Industries</a>
+                <div class="flex flex-col gap-3 pt-4 border-t border-gray-100">
+                    <a href="tel:+919876543210"
+                        class="flex w-full items-center justify-center gap-2 border-2 border-slate-200 text-slate-600 py-3 rounded-md font-mono font-bold uppercase text-sm hover:border-black hover:text-black hover:bg-slate-50 transition-colors">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z">
+                            </path>
+                        </svg>
+                        Call Now
+                    </a>
+                    <a href="contact.html"
+                        class="flex w-full items-center justify-center gap-2 bg-accent text-black py-3 rounded-md font-mono font-bold uppercase text-sm shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] hover:shadow-none hover:translate-x-[2px] hover:translate-y-[2px] border-2 border-transparent hover:border-black transition-all">
+                        Get a Quote
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <div class="bg-slate-900 py-12 sm:py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="font-heading text-4xl sm:text-5xl font-black text-white mb-4">Rail Installation & Alignment</h1>
+            <p class="text-xl text-slate-400 max-w-2xl mx-auto">Precision alignment to stop wheel wear and ensure smooth
+                crane travel.</p>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="flex-grow py-12 lg:py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row gap-16">
+                <!-- Main Info -->
+                <div class="lg:w-2/3">
+                    <div
+                        class="w-full h-64 sm:h-80 bg-slate-200 rounded-xl object-cover mb-8 flex items-center justify-center text-slate-400 font-bold">
+                        Rail Alignment Image</div>
+
+                    <h2 class="font-heading text-3xl font-bold text-slate-900 mb-6">Stop Wearing Out Your Crane Wheels
+                    </h2>
+                    <p class="text-slate-600 mb-6 leading-relaxed text-justify lg:text-left">
+                        Misaligned crane rails are the #1 cause of premature wheel wear, excessive vibration, and
+                        structural stress. We use advanced surveying tools to align your gantry rails within millimeters
+                        of tolerance, ensuring your EOT crane glides smoothly and safely.
+                    </p>
+
+                    <h3 class="font-heading text-2xl font-bold text-slate-900 mt-10 mb-4">Our Rail Services</h3>
+                    <div class="grid md:grid-cols-2 gap-6 mb-10">
+                        <div class="bg-white p-6 rounded-lg border border-gray-200 shadow-sm">
+                            <h4 class="font-bold text-slate-900 mb-2">Laser Alignment Survey</h4>
+                            <p class="text-sm text-slate-600">Precise measurement of span, straightness, and elevation
+                                using total stations.</p>
+                        </div>
+                        <div class="bg-white p-6 rounded-lg border border-gray-200 shadow-sm">
+                            <h4 class="font-bold text-slate-900 mb-2">Rail Replacement</h4>
+                            <p class="text-sm text-slate-600">Replacing worn-out square bars or railway rails with new,
+                                properly graded tracks.</p>
+                        </div>
+                        <div class="bg-white p-6 rounded-lg border border-gray-200 shadow-sm">
+                            <h4 class="font-bold text-slate-900 mb-2">Grouting & Anchoring</h4>
+                            <p class="text-sm text-slate-600">Fixing loose rail clips and re-grouting base plates with
+                                high-strength epoxy.</p>
+                        </div>
+                        <div class="bg-white p-6 rounded-lg border border-gray-200 shadow-sm">
+                            <h4 class="font-bold text-slate-900 mb-2">Joint Welding</h4>
+                            <p class="text-sm text-slate-600">Thermit welding of rail joints to create a seamless track,
+                                eliminating wheel shock.</p>
+                        </div>
+                    </div>
+
+                    <h3 class="font-heading text-2xl font-bold text-slate-900 mb-4">Signs of Rail Issues</h3>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-start gap-3">
+                            <svg class="w-6 h-6 text-red-500 flex-shrink-0" fill="none" stroke="currentColor"
+                                viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M10 14l2-2m0 0l2-2m-2 2l-2-2m2 2l2 2m7-2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                            </svg>
+                            <span class="text-slate-700"><strong>Screeching Noise:</strong> Loud metal-on-metal noise
+                                during travel.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <svg class="w-6 h-6 text-red-500 flex-shrink-0" fill="none" stroke="currentColor"
+                                viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M10 14l2-2m0 0l2-2m-2 2l-2-2m2 2l2 2m7-2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                            </svg>
+                            <span class="text-slate-700"><strong>Flange Wear:</strong> Crane wheels wearing out on one
+                                side only.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <svg class="w-6 h-6 text-red-500 flex-shrink-0" fill="none" stroke="currentColor"
+                                viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M10 14l2-2m0 0l2-2m-2 2l-2-2m2 2l2 2m7-2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                            </svg>
+                            <span class="text-slate-700"><strong>Vibration:</strong> Excessive shaking of the bridge
+                                structure.</span>
+                        </li>
+                    </ul>
+
+                </div>
+
+                <!-- Sidebar Call to Action -->
+                <div class="lg:w-1/3">
+                    <div class="bg-slate-50 p-8 rounded-xl border border-gray-200 sticky top-24">
+                        <h4 class="font-heading font-bold text-xl text-slate-900 mb-4">Fix Your Crane Rails</h4>
+                        <p class="text-slate-600 mb-6 text-sm">Poor alignment damages the entire crane structure.
+                            Schedule a laser survey today.</p>
+
+                        <div class="space-y-4">
+                            <a href="tel:+919876543210"
+                                class="flex items-center justify-center gap-2 w-full bg-slate-900 text-white font-bold py-3 rounded-lg hover:bg-slate-800 transition">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z">
+                                    </path>
+                                </svg>
+                                Call for Survey
+                            </a>
+                            <a href="contact.html"
+                                class="flex items-center justify-center gap-2 w-full bg-white text-slate-900 border-2 border-slate-900 font-bold py-3 rounded-lg hover:bg-slate-50 transition">
+                                Contact Us
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-white pt-16 pb-8 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+                <!-- Brand -->
+                <div>
+                    <div class="flex items-center gap-3 mb-6">
+                        <div
+                            class="w-10 h-10 bg-slate-800 rounded-lg flex items-center justify-center text-accent font-mono font-bold text-xl">
+                            CE</div>
+                        <span class="font-heading font-black text-2xl tracking-tighter text-white">CRANELIX</span>
+                    </div>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-6 font-mono">
+                        Your trusted partner for EOT crane services, maintenance, and heavy fabrication in Ranchi and
+                        across Jharkhand.
+                    </p>
+                    <div class="flex gap-4">
+                        <!-- Social Placeholders -->
+                        <a href="#"
+                            class="w-8 h-8 rounded-full bg-slate-800 flex items-center justify-center text-slate-400 hover:bg-accent hover:text-black transition">
+                            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z" />
+                            </svg>
+                        </a>
+                        <a href="#"
+                            class="w-8 h-8 rounded-full bg-slate-800 flex items-center justify-center text-slate-400 hover:bg-accent hover:text-black transition">
+                            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.85-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h5 class="font-mono font-bold text-white mb-6 uppercase tracking-wider text-sm">Quick Links</h5>
+                    <ul class="space-y-3 text-sm text-slate-400 font-mono">
+                        <li><a href="index.html" class="hover:text-accent transition">Home</a></li>
+                        <li><a href="about.html" class="hover:text-accent transition">About Us</a></li>
+                        <li><a href="services.html" class="hover:text-accent transition">Our Services</a></li>
+                        <li><a href="industries.html" class="hover:text-accent transition">Industries Served</a></li>
+                        <li><a href="contact.html" class="hover:text-accent transition">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <!-- Services -->
+                <div>
+                    <h5 class="font-mono font-bold text-white mb-6 uppercase tracking-wider text-sm">Services</h5>
+                    <ul class="space-y-3 text-sm text-slate-400 font-mono">
+                        <li><a href="eot-crane.html" class="hover:text-accent transition">EOT Crane Maintenance</a></li>
+                        <li><a href="crane-modernization.html" class="hover:text-accent transition">Crane
+                                Modernization</a></li>
+                        <li><a href="structural-fabrication.html" class="hover:text-accent transition">Structural
+                                Fabrication</a></li>
+                        <li><a href="rail-alignment.html" class="hover:text-accent transition">Rail Alignment</a></li>
+                        <li><a href="spare-parts.html" class="hover:text-accent transition">Spare Parts Supply</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact -->
+                <div>
+                    <h5 class="font-mono font-bold text-white mb-6 uppercase tracking-wider text-sm">Contact Info</h5>
+                    <ul class="space-y-4 text-sm text-slate-400 font-mono">
+                        <li class="flex items-start gap-3">
+                            <svg class="flex-shrink-0 w-5 h-5 text-accent" fill="none" stroke="currentColor"
+                                viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z">
+                                </path>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                            </svg>
+                            <span>Plot No. 123, Industrial Area,<br>Tupudana, Ranchi,<br>Jharkhand - 834003</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <svg class="flex-shrink-0 w-5 h-5 text-accent" fill="none" stroke="currentColor"
+                                viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z">
+                                </path>
+                            </svg>
+                            <a href="tel:+919876543210" class="hover:text-white transition">+91 98765 43210</a>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <svg class="flex-shrink-0 w-5 h-5 text-accent" fill="none" stroke="currentColor"
+                                viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z">
+                                </path>
+                            </svg>
+                            <a href="mailto:info@cranelix.com" class="hover:text-white transition">info@cranelix.com</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-slate-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-slate-500 text-sm font-mono">© 2026 Cranelix Engineers. All rights reserved.</p>
+                <div class="flex gap-6 text-sm text-slate-500 font-mono">
+                    <a href="#" class="hover:text-white transition">Privacy Policy</a>
+                    <a href="#" class="hover:text-white transition">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Call Buttons -->
+    <div class="fixed bottom-0 left-0 right-0 z-40 flex md:hidden">
+        <a href="tel:+919876543210"
+            class="flex-1 bg-slate-900 text-white font-bold py-4 flex items-center justify-center gap-2 hover:bg-slate-800">Call
+            Now</a>
+        <a href="https://wa.me/919876543210"
+            class="flex-1 bg-green-600 text-white font-bold py-4 flex items-center justify-center gap-2 hover:bg-green-700">WhatsApp</a>
+    </div>
+
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>
